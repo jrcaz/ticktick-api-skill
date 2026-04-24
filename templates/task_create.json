@@ -1,0 +1,23 @@
+{
+  "title": "Task title here",
+  "projectId": "YOUR_PROJECT_ID",
+  "content": "Task body / description text",
+  "desc": "Short description",
+  "priority": 1,
+  "startDate": "2024-01-15T09:00:00+0000",
+  "dueDate": "2024-01-15T17:00:00+0000",
+  "isAllDay": false,
+  "timeZone": "America/New_York",
+  "items": [
+    {
+      "title": "Checklist item 1",
+      "status": 0,
+      "sortOrder": 0
+    },
+    {
+      "title": "Checklist item 2",
+      "status": 0,
+      "sortOrder": 1
+    }
+  ]
+}
